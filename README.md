@@ -98,8 +98,8 @@ These papers are shared freely for the benefit of the scientific community, educ
 #### Mass & Decay (`papers/physics/mass_decay/`)
 
 > 💻 **Representation code** (Swift):
-> - Hadron Mass — Representations I, II & III: [`code/mass/HadronMasses_ThreeRepresentations.swift`](./code/mass/HadronMasses_ThreeRepresentations.swift)
-> - Hadron Decay — Representation II: [`code/mass/HadronDecay_Representation_II_FirstPass.swift`](./code/mass/HadronDecay_Representation_II_FirstPass.swift)
+> - Hadron Mass — Representations I, II & III: [`code/mass_decay/HadronMasses_ThreeRepresentations.swift`](./code/mass_decay/HadronMasses_ThreeRepresentations.swift)
+> - Hadron Decay — Representation II: [`code/mass_decay/HadronDecay_Representation_II_ABC_Refined.swift`](./code/mass_decay/HadronDecay_Representation_II_ABC_Refined.swift)
 
 ##### ⚛️ Hadronic Mass from Confinement, Transition Structure and Operator State Realization  
 *A Sparse Bra-Ket Operator Formulation of the Hadronic Mass Law*  
@@ -239,8 +239,21 @@ These papers are shared freely for the benefit of the scientific community, educ
 
 ---
 
-### Mass & Decay (`code/mass/`)
-*Code documentation to be added.*
+### Mass & Decay (`code/mass_decay/`)
+
+#### Swift — Hadron Mass & Decay Representations
+- **Hadron Mass — Representations I, II & III** ([`code/mass_decay/HadronMasses_ThreeRepresentations.swift`](./code/mass_decay/HadronMasses_ThreeRepresentations.swift))
+  - Evaluates all three hadronic mass representations across the 346-hadron dataset (203 mesons, 143 baryons), selectable via `calculateCoef` and `useHeirarchy`:
+    - **Representation I** (`calculateCoef = false`): explicit tabulated coupling coefficients for empirical configuration-space closure
+    - **Representation II** (`calculateCoef = true`, `useHeirarchy = true`): analytical quark-mass hierarchy backbone equations (`mesonRealizationEnergy`, `baryonRealizationEnergy`) derived from the six reference quark masses and four consolidated energy constants
+    - **Representation III** (`calculateCoef = true`, `useHeirarchy = false`): eleven direct state reference energies (6 mesonic, 5 baryonic) with integer perturbation multipliers on a shared `7.16735 MeV` energy quantum (`coarse` / `refined` meson levels and optional nucleon isospin-splitting refinement)
+- **Hadron Decay — Representation II (ABC Refined)** ([`code/mass_decay/HadronDecay_Representation_II_ABC_Refined.swift`](./code/mass_decay/HadronDecay_Representation_II_ABC_Refined.swift))
+  - Predicts hadronic decay lifetimes across the 308-entry dataset (177 mesons, 131 baryons) using the same quantum-configuration feature vocabulary (`DecayConfiguration`) as `HadronMasses_ThreeRepresentations.swift`
+  - Separates the flavor-dependent reference lifetime $\kappa (h / \Delta E)$ from state-dependent power-of-ten scaling and residual configuration weights (`stateDecay`), reporting per-hadron relative error and overall MAPE
+
+#### Companion Python Scripts & Xcode Playgrounds
+- **Python:** [`HadronMass.py`](./code/mass_decay/HadronMass.py), [`BaryonMass.py`](./code/mass_decay/BaryonMass.py), [`MesonMass.py`](./code/mass_decay/MesonMass.py), [`HadronDecay.py`](./code/mass_decay/HadronDecay.py)
+- **Xcode Playgrounds:** `HadronMasses.playground`, `BaryonMasses.playground`, `MesonMasses.playground`, `HardonDecay.playground`, `BaryonDecay.playground`, `MesonDecay.playground`
 
 ---
 
