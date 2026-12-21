@@ -125,6 +125,13 @@ These papers are shared freely for the benefit of the scientific community, educ
 - → [`papers/physics/mass_decay/Hadronic_Decay_Lifetimes_from_Quantum_Configuration_Space.pdf`](./papers/physics/mass_decay/Hadronic_Decay_Lifetimes_from_Quantum_Configuration_Space.pdf)
 - 📝 Blog: [Hadronic Decay — Discovering the Hidden Geometry of Quantum Configuration Space](https://thomaslockblog.wordpress.com/2026/12/18/hadronic-decay-discovering-the-hidden-geometry-of-quantum-configuration-space/)
 
+##### 🌉 Hadronic Quantum Configuration Space within Unified Carrier and Effective Field Theory  
+*Bridging the Unified Carrier–Field Architecture to Hadronic Mass and Decay*  
+- Develops a mathematical correspondence between the unified carrier wavefunction, its non-Abelian effective field, and the common hadronic quantum configuration space of mass and decay lifetimes  
+- Reconstructs the effective confinement profile exactly via a nonlinear relative-phase equation and nested $SU(3)$ commutator structure with native coupling $g_s^{\text{UNI}} = 1$ and no additional fitted parameters  
+- Realizes all eight hadronic quantum configuration features from collective mesonic and baryonic carrier states and unites hadronic mass and decay width in an effective complex energy representation  
+- → [`papers/physics/mass_decay/Hadronic_Quantum_Configuration_Space_within_Unified_Carrier_and_Effective_Field_Theory.pdf`](./papers/physics/mass_decay/Hadronic_Quantum_Configuration_Space_within_Unified_Carrier_and_Effective_Field_Theory.pdf)
+
 ##### 🔭 Mesonic Mass Spectrum Prediction from Hadronic Operator State Realization  
 *Conditional Mass Predictions and Experimental Search Windows for Unobserved Mesons*  
 - Extends the frozen hadronic mass operator beyond its calibrated spectrum to catalogue 407 candidate configurations across ten mesonic flavor families  
